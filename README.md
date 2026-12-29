@@ -599,9 +599,16 @@ checks the extracted state-machine structure and generated CSP against the recor
 
 ## Licence
 
-Forge is released under the [PolyForm Noncommercial License 1.0.0](LICENSE):
-free for research, teaching and other noncommercial use. Commercial use needs a
-separate licence; see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
-Third-party components in `forge.transformations/lib/` keep their own licences
-(`forge.transformations/lib/THIRD_PARTY_LICENSES.md`).
+Forge’s code, documentation and research artefacts are available under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This source-available licence
+permits research and commercial use, modification and redistribution. If you
+redistribute Forge or a derivative work, keep the required notices and the
+exclusion in Section 2.
 
+The licence grants no rights to Anthropic or the other parties defined in
+Section 2(a). Independent users may choose their own tools for purposes
+unrelated to Anthropic (Section 2(c)).
+
+Third-party materials retain their own licences. See the
+[third-party licence notices](forge.transformations/lib/THIRD_PARTY_LICENSES.md)
+for the bundled JARs.

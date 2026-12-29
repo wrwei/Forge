@@ -60,4 +60,5 @@ M2M limitation), and Isabelle with all lemmas (including `deadlock_free`) proved
 
 ## License
 
-MIT — see [`../LICENSE`](../LICENSE).
+Forge’s own artefacts are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE).
+Third-party materials retain their own licences.
