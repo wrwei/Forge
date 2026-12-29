@@ -599,15 +599,15 @@ checks the extracted state-machine structure and generated CSP against the recor
 
 ## Licence
 
-Forge’s code, documentation and research artefacts are available under the
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This source-available licence
-permits research and commercial use, modification and redistribution. If you
-redistribute Forge or a derivative work, keep the required notices and the
-exclusion in Section 2.
+**Noncommercial research is free.** You may use, modify and redistribute
+Forge’s code, documentation and research artefacts for noncommercial
+research under the [Forge Research Licence](LICENSE). This adaptation of
+MIT + NO CLAUDE (MITNC-1.0) retains the exclusion of Anthropic and the
+other parties defined in Section 2. Include the full licence and copyright
+notice when sharing Forge or derivative works.
 
-The licence grants no rights to Anthropic or the other parties defined in
-Section 2(a). Independent users may choose their own tools for purposes
-unrelated to Anthropic (Section 2(c)).
+**Commercial use requires a [separate paid licence](COMMERCIAL-LICENSE.md).**
+This includes research and development for commercial advantage.
 
 Third-party materials retain their own licences. See the
 [third-party licence notices](forge.transformations/lib/THIRD_PARTY_LICENSES.md)

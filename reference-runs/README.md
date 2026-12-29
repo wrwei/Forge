@@ -60,5 +60,7 @@ M2M limitation), and Isabelle with all lemmas (including `deadlock_free`) proved
 
 ## License
 
-Forge’s own artefacts are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE).
+Forge’s artefacts are free for noncommercial research under the
+[Forge Research Licence](../LICENSE), which includes the No Claude exclusion.
+Commercial use requires a [separate paid licence](../COMMERCIAL-LICENSE.md).
 Third-party materials retain their own licences.
