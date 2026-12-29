@@ -66,4 +66,5 @@ isabelle build -D formal-artefacts/isabelle -v -o timeout=600
 
 ## License
 
-MIT — see [`../../LICENSE`](../../LICENSE).
+Forge’s own artefacts are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](../../LICENSE).
+Third-party materials retain their own licences.
